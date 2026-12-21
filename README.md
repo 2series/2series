@@ -18,7 +18,7 @@
 
 ### How I Build (Non-Negotiables)
 
-- **No silent tool failures in AI.** Every `LangGraph` step and **MCP** tool call runs behind strict `Pydantic` I/O contracts and state checkpoints—if a model drifts, the runtime catches it before production sees it.
+- **No silent tool failures in AI.** Every `LangGraph` step and **MCP** tool call runs behind strict `Pydantic` I/O contracts and state checkpoints, if a model drifts, the runtime catches it before production sees it.
 - **Backpressure beats heroics.** Decouple burst ingestion (`Kafka / Kinesis`) from stateful writes (`TimescaleDB / Redis`), enforce idempotency keys at the boundary, and build DLQ replay before you need it at 3 AM.
 - **Zero-trust & observable from commit one.** Secrets inject at runtime (`Vault`), schema drift blocks CI (`Great Expectations`), and every span carries `OpenTelemetry` latency + token telemetry.
 
