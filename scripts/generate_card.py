@@ -65,7 +65,7 @@ def pick_color(r, g, b, lum):
     return "#64748b"
 
 
-def avatar_to_svg_rows(cols=56, rows=29):
+def avatar_to_svg_rows(cols=54, rows=27):
     resp = requests.get(AVATAR_URL, timeout=15)
     img = Image.open(BytesIO(resp.content)).convert("RGB")
     img = ImageEnhance.Contrast(img).enhance(1.22)
@@ -73,7 +73,7 @@ def avatar_to_svg_rows(cols=56, rows=29):
 
     svg_rows = []
     for y in range(rows):
-        y_pos = 34 + y * 14
+        y_pos = 48 + y * 14
         runs = []
         curr_color = None
         curr_text = ""
@@ -187,6 +187,7 @@ def build_svg():
     .dots {{ fill: #334155; }}
     .val {{ fill: #5eead4; }}
     .rule {{ fill: #263548; }}
+    .status-txt {{ fill: #94a3b8; font-size: 10px; letter-spacing: 0.4px; }}
   </style>
 
   <rect x="1.5" y="1.5" width="877" height="462" rx="8" fill="#0b1320" stroke="url(#rivieraBorder)" stroke-width="1.5"/>
@@ -198,6 +199,13 @@ def build_svg():
 
   <g xml:space="preserve">
 {right_rows}
+  </g>
+
+  <g transform="translate(26, 444)">
+    <circle cx="5" cy="5" r="4" fill="#5eead4">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="16" y="9" class="status-txt">OPEN TO PRINCIPAL / STAFF REMOTE · EMEA · UK · US EST</text>
   </g>
 
   <g transform="translate(715, 448)">
