@@ -1,55 +1,70 @@
 <p align="center">
-  <a href="https://2series.github.io/" target="_blank" rel="noreferrer"><img src="https://user-images.githubusercontent.com/39242447/151675327-800eba04-30b5-4bcf-924e-a8e4144c7ea0.jpg" alt="my banner"></a>
+  <a href="https://rihadvariawa.carrd.co/" target="_blank" rel="noreferrer">
+    <img src="./assets/neofetch.svg" alt="Rihad Variawa - Monte Carlo Neofetch Profile" />
+  </a>
 </p>
-
-<h1 align="center">Hi there, I'm Rihad (he/him) 👋</h1>
 
 <p align="center">
-  <a href="https://2series.github.io/Portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-WebApp-blue?style=for-the-badge&logo=react" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/rihadvariawa/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail" alt="Email"/></a>
+  <a href="https://rihadvariawa.carrd.co/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-rihadvariawa.carrd.co-0B1320?style=for-the-badge&logo=About.me&logoColor=E0B56C&labelColor=17253B" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/rihadvariawa/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-in%2Frihadvariawa-0B1320?style=for-the-badge&logo=linkedin&logoColor=5EEAD4&labelColor=17253B" alt="LinkedIn"/></a>
+  <a href="mailto:rihadv021@gmail.com"><img src="https://img.shields.io/badge/Email-rihadv021%40gmail.com-0B1320?style=for-the-badge&logo=gmail&logoColor=E07A5F&labelColor=17253B" alt="Email"/></a>
 </p>
 
-Lead Platform Architect & Backend Specialist. Focusing on Production RAG, Forensic AI, and Scalable Infrastructure.
+Principal Software Engineer with **12+ years** building mission-critical distributed systems, low-latency trading & FinTech infrastructure, and production agentic AI platforms across **London, South Africa, and APAC**.
 
--   🤖 **What I build:** End-to-end ML pipelines, from data ingestion to monitored deployment.
--   🛡️ **My Focus:** Creating robust security protocols to defend systems against emerging threats.
--   🔭 **Currently Exploring:** Advancements in Explainable AI (XAI) to make models more transparent.
--   📫 **Get in Touch:** You can reach me via [**LinkedIn**](https://www.linkedin.com/in/rihadvariawa/).
+- ⚡ **High-Throughput Streaming:** Architecting decoupled event pipelines (`Kafka`, `AWS Kinesis`) ingesting **2 TB/hr** and **2M+ daily requests** at **sub-15ms p99** database latencies.
+- 🤖 **Agentic AI & Tool Runtimes:** Engineering deterministic `LangGraph` workflows, custom **Model Context Protocol (MCP)** servers, and hybrid vector retrieval (`pgvector`, `Pinecone`).
+- 🛡️ **Resilience & Observability:** Zero-downtime PostgreSQL → TimescaleDB migrations, idempotent double-entry ledgers, multi-region failover (**99.95%** SLA), and full `OpenTelemetry` + `Datadog` tracing.
+- 📫 **Connect:** [**LinkedIn**](https://www.linkedin.com/in/rihadvariawa/) · [**rihadv021@gmail.com**](mailto:rihadv021@gmail.com)
 
 ---
 
-### My Work
+### 🏗️ Production Architecture Highlights
 
-I enjoy sharing my projects and contributing to the open-source community. Here are a few things I'm proud of.
-
-| Project | Language | Stars | Forks | Issues | Pull Requests |
-|---|---|---|---|---|---|
-| [**cyber-labs-2series**<br/>_Cybersecurity labs and exercises_](https://github.com/2series/cyber-labs-2series) | `Python` | ![GitHub stars](https://img.shields.io/github/stars/2series/cyber-labs-2series?style=social) | ![GitHub forks](https://img.shields.io/github/forks/2series/cyber-labs-2series?style=social) | ![GitHub issues](https://img.shields.io/github/issues/2series/cyber-labs-2series) | ![GitHub PRs](https://img.shields.io/github/issues-pr/2series/cyber-labs-2series) |
-| [**crypto-price-prediction**<br/>_Predicting cryptocurrency prices_](https://github.com/2series/crypto-price-prediction) | `Jupyter Notebook` | ![GitHub stars](https://img.shields.io/github/stars/2series/crypto-price-prediction?style=social) | ![GitHub forks](https://img.shields.io/github/forks/2series/crypto-price-prediction?style=social) | ![GitHub issues](https://img.shields.io/github/issues/2series/crypto-price-prediction) | ![GitHub PRs](https://img.shields.io/github/issues-pr/2series/crypto-price-prediction) |
-| [**taxi-rides-nyc**<br/>_Analyzing NYC taxi ride data_](https://github.com/2series/taxi-rides-nyc) | `Jupyter Notebook` | ![GitHub stars](https://img.shields.io/github/stars/2series/taxi-rides-nyc?style=social) | ![GitHub forks](https://img.shields.io/github/forks/2series/taxi-rides-nyc?style=social) | ![GitHub issues](https://img.shields.io/github/issues/2series/taxi-rides-nyc) | ![GitHub PRs](https://img.shields.io/github/issues-pr/2series/taxi-rides-nyc) |
-| [**chessboard**<br/>_A functional chessboard implementation_](https://github.com/2series/chessboard) | `Python` | ![GitHub stars](https://img.shields.io/github/stars/2series/chessboard?style=social) | ![GitHub forks](https://img.shields.io/github/forks/2series/chessboard?style=social) | ![GitHub issues](https://img.shields.io/github/issues/2series/chessboard) | ![GitHub PRs](https://img.shields.io/github/issues-pr/2series/chessboard) |
+| System | Architecture & Stack | Measured Impact |
+|---|---|---|
+| **Agentic Workflow Engine & MCP Runtime** | `Python`, `FastAPI`, `LangGraph`, `MCP`, `Pydantic`, `pgvector` | Deterministic schema validation + hybrid retrieval cutting inference compute overhead by **28%** |
+| **Continuous AI Eval & Observability** | `OpenTelemetry`, `Datadog`, `Docker`, `Kubernetes (EKS/AKS)` | Automated CI/CD retrieval/safety evals; hardened multi-stage containers **45% smaller** |
+| **Tier-1 Banking & Telemetry Platforms** | `TimescaleDB`, `PostgreSQL`, `AWS Kinesis`, `Redis`, `DynamoDB` | **3x** query throughput across **1B+ rows**; **55%** lower MTTR via circuit breakers & DLQ replay |
+| **Low-Latency Quantitative Execution** | `Python`, `NumPy`, `Linux Sockets (epoll / TCP_NODELAY)` | **Sub-5ms** algorithmic pricing handling **$50M+ daily volume** at **99.99%** feed availability |
 
 ---
 
-### 💻 My Superhero Tech Arsenal
+### 📌 Featured Open Source
+
+| Repository | Description | Stack | Activity |
+|---|---|---|---|
+| [**clean-energy-app**](https://github.com/2series/clean-energy-app) | Solar energy yield estimator from coordinates & roof geometry | `HTML` · `JS` | ![Stars](https://img.shields.io/github/stars/2series/clean-energy-app?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/clean-energy-app?style=flat-square&color=5EEAD4&labelColor=0B1320) |
+| [**cyber-labs-2series**](https://github.com/2series/cyber-labs-2series) | Cybersecurity labs, defensive tooling, and exercises | `Python` | ![Stars](https://img.shields.io/github/stars/2series/cyber-labs-2series?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/cyber-labs-2series?style=flat-square&color=5EEAD4&labelColor=0B1320) |
+| [**taxi-rides-nyc**](https://github.com/2series/taxi-rides-nyc) | Large-scale NYC taxi trip data engineering & analysis | `Jupyter` · `Python` | ![Stars](https://img.shields.io/github/stars/2series/taxi-rides-nyc?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/taxi-rides-nyc?style=flat-square&color=5EEAD4&labelColor=0B1320) |
+| [**Data-Scientist-Portfolio**](https://github.com/2series/Data-Scientist-Portfolio) | Web portfolio & interactive project showcase | `HTML` · `CSS` | ![Stars](https://img.shields.io/github/stars/2series/Data-Scientist-Portfolio?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/Data-Scientist-Portfolio?style=flat-square&color=5EEAD4&labelColor=0B1320) |
+
+---
+
+### ⚙️ Core Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Python_3.11+-0B1320?style=for-the-badge&logo=python&logoColor=E0B56C" alt="Python"/>
+  <img src="https://img.shields.io/badge/FastAPI-0B1320?style=for-the-badge&logo=fastapi&logoColor=5EEAD4" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/TypeScript-0B1320?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/LangGraph-0B1320?style=for-the-badge&logo=langchain&logoColor=5EEAD4" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-0B1320?style=for-the-badge&logo=apachekafka&logoColor=EFE9DE" alt="Kafka"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1320?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-0B1320?style=for-the-badge&logo=redis&logoColor=E07A5F" alt="Redis"/>
+  <img src="https://img.shields.io/badge/AWS-0B1320?style=for-the-badge&logo=amazonaws&logoColor=E0B56C" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Kubernetes-0B1320?style=for-the-badge&logo=kubernetes&logoColor=38BDF8" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Docker-0B1320?style=for-the-badge&logo=docker&logoColor=5EEAD4" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Terraform-0B1320?style=for-the-badge&logo=terraform&logoColor=E0B56C" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/OpenTelemetry-0B1320?style=for-the-badge&logo=opentelemetry&logoColor=5EEAD4" alt="OpenTelemetry"/>
+  <img src="https://img.shields.io/badge/Datadog-0B1320?style=for-the-badge&logo=datadog&logoColor=E07A5F" alt="Datadog"/>
+  <img src="https://img.shields.io/badge/PyTorch-0B1320?style=for-the-badge&logo=pytorch&logoColor=E07A5F" alt="PyTorch"/>
 </p>
 
 ---
 
-### 📊 My Avenger-Level Stats
+### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=2series&show_icons=true&theme=radical&rank_icon=github" alt="Rihad's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2series&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=2series&background=0B1320&border=E0B56C&stroke=1E293B&ring=5EEAD4&fire=E07A5F&currStreakNum=EFE9DE&sideNums=EFE9DE&currStreakLabel=E0B56C&sideLabels=E0B56C&dates=94A3B8" alt="Rihad's GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2series&layout=compact&bg_color=0B1320&border_color=E0B56C&title_color=E0B56C&text_color=EFE9DE&hide=jupyter%20notebook,html,matlab" alt="Top Languages" />
 </p>
