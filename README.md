@@ -1,47 +1,36 @@
 <p align="center">
   <a href="https://rihadvariawa.carrd.co/" target="_blank" rel="noreferrer">
-    <img src="./assets/neofetch.svg" alt="Rihad Variawa - Monte Carlo Neofetch Profile" />
+    <img src="./assets/neofetch.svg" alt="Rihad Variawa" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://rihadvariawa.carrd.co/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-rihadvariawa.carrd.co-0B1320?style=for-the-badge&logo=About.me&logoColor=E0B56C&labelColor=17253B" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/rihadvariawa/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-in%2Frihadvariawa-0B1320?style=for-the-badge&logo=linkedin&logoColor=5EEAD4&labelColor=17253B" alt="LinkedIn"/></a>
+  <a href="https://cal.com/rihad-variawa" target="_blank"><img src="https://img.shields.io/badge/Book_a_Call-cal.com-0B1320?style=for-the-badge&logo=googlecalendar&logoColor=5EEAD4&labelColor=17253B" alt="Schedule a Call"/></a>
+  <a href="https://rihadvariawa.carrd.co/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-carrd.co-0B1320?style=for-the-badge&logo=About.me&logoColor=E0B56C&labelColor=17253B" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/rihadvariawa/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1320?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=17253B" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@rihadvariawa" target="_blank"><img src="https://img.shields.io/badge/Writing-Medium-0B1320?style=for-the-badge&logo=medium&logoColor=EFE9DE&labelColor=17253B" alt="Medium"/></a>
   <a href="mailto:rihadv021@gmail.com"><img src="https://img.shields.io/badge/Email-rihadv021%40gmail.com-0B1320?style=for-the-badge&logo=gmail&logoColor=E07A5F&labelColor=17253B" alt="Email"/></a>
 </p>
 
-Principal Software Engineer with **12+ years** building mission-critical distributed systems, low-latency trading & FinTech infrastructure, and production agentic AI platforms across **London, South Africa, and APAC**.
-
-- ⚡ **High-Throughput Streaming:** Architecting decoupled event pipelines (`Kafka`, `AWS Kinesis`) ingesting **2 TB/hr** and **2M+ daily requests** at **sub-15ms p99** database latencies.
-- 🤖 **Agentic AI & Tool Runtimes:** Engineering deterministic `LangGraph` workflows, custom **Model Context Protocol (MCP)** servers, and hybrid vector retrieval (`pgvector`, `Pinecone`).
-- 🛡️ **Resilience & Observability:** Zero-downtime PostgreSQL → TimescaleDB migrations, idempotent double-entry ledgers, multi-region failover (**99.95%** SLA), and full `OpenTelemetry` + `Datadog` tracing.
-- 📫 **Connect:** [**LinkedIn**](https://www.linkedin.com/in/rihadvariawa/) · [**rihadv021@gmail.com**](mailto:rihadv021@gmail.com)
+**TL;DR:** Principal Software Engineer with **12+ years** building systems that don't drop packets, deadlock under load, or hallucinate in production. I build high-throughput `Python / FastAPI` backends, event-driven streaming (`Kafka / AWS Kinesis`), and deterministic `LangGraph / MCP` agent runtimes. Based in South Africa (`UTC+2`), working remote across **UK / EU / US EST**.
 
 ---
 
-### 🏗️ Production Architecture Highlights
+### What I'm building now
 
-| System | Architecture & Stack | Measured Impact |
-|---|---|---|
-| **Agentic Workflow Engine & MCP Runtime** | `Python`, `FastAPI`, `LangGraph`, `MCP`, `Pydantic`, `pgvector` | Deterministic schema validation + hybrid retrieval cutting inference compute overhead by **28%** |
-| **Continuous AI Eval & Observability** | `OpenTelemetry`, `Datadog`, `Docker`, `Kubernetes (EKS/AKS)` | Automated CI/CD retrieval/safety evals; hardened multi-stage containers **45% smaller** |
-| **Tier-1 Banking & Telemetry Platforms** | `TimescaleDB`, `PostgreSQL`, `AWS Kinesis`, `Redis`, `DynamoDB` | **3x** query throughput across **1B+ rows**; **55%** lower MTTR via circuit breakers & DLQ replay |
-| **Low-Latency Quantitative Execution** | `Python`, `NumPy`, `Linux Sockets (epoll / TCP_NODELAY)` | **Sub-5ms** algorithmic pricing handling **$50M+ daily volume** at **99.99%** feed availability |
+- **Production Agentic Runtimes & MCP Servers** *(Applied Systems Lab)* — Orchestrating multi-step enterprise agents with `LangGraph`, custom **Model Context Protocol (MCP)** tool servers, and strict `Pydantic` I/O contracts so tool calls never silently fail. Hybrid retrieval (`pgvector` + `Pinecone`) + token telemetry cut inference compute overhead by **28%**, with end-to-end tracing in `OpenTelemetry` & `Datadog`.
+- [**async-ml-inference-redis-engine**](https://github.com/2series/async-ml-inference-redis-engine) — Non-blocking ML inference gateway using `HTTP 202 Accepted` UUID task tokenization and a `Redis` TTL result broker (`ex=600`) to keep API response times **< 5ms** under burst load.
+- [**enterprise-mlops-devsecops-pipeline**](https://github.com/2series/enterprise-mlops-devsecops-pipeline) — 3-stage blocking release pipeline with runtime `HashiCorp Vault (KV v2)` secret injection, `Great Expectations` PR schema-drift gates, and `MLflow` + `PostgreSQL` + `SeaweedFS (S3)` model promotion.
 
----
+### Before that
 
-### 📌 Featured Open Source
-
-| Repository | Description | Stack | Activity |
-|---|---|---|---|
-| [**clean-energy-app**](https://github.com/2series/clean-energy-app) | Solar energy yield estimator from coordinates & roof geometry | `HTML` · `JS` | ![Stars](https://img.shields.io/github/stars/2series/clean-energy-app?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/clean-energy-app?style=flat-square&color=5EEAD4&labelColor=0B1320) |
-| [**cyber-labs-2series**](https://github.com/2series/cyber-labs-2series) | Cybersecurity labs, defensive tooling, and exercises | `Python` | ![Stars](https://img.shields.io/github/stars/2series/cyber-labs-2series?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/cyber-labs-2series?style=flat-square&color=5EEAD4&labelColor=0B1320) |
-| [**taxi-rides-nyc**](https://github.com/2series/taxi-rides-nyc) | Large-scale NYC taxi trip data engineering & analysis | `Jupyter` · `Python` | ![Stars](https://img.shields.io/github/stars/2series/taxi-rides-nyc?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/taxi-rides-nyc?style=flat-square&color=5EEAD4&labelColor=0B1320) |
-| [**Data-Scientist-Portfolio**](https://github.com/2series/Data-Scientist-Portfolio) | Web portfolio & interactive project showcase | `HTML` · `CSS` | ![Stars](https://img.shields.io/github/stars/2series/Data-Scientist-Portfolio?style=flat-square&color=E0B56C&labelColor=0B1320) ![Last Commit](https://img.shields.io/github/last-commit/2series/Data-Scientist-Portfolio?style=flat-square&color=5EEAD4&labelColor=0B1320) |
+- **Tier-1 Banking Infrastructure** *(Systemiclogic, 2021–2022)* — Inherited deadlock-prone monolithic `PostgreSQL` databases; led a zero-downtime migration to partitioned `TimescaleDB` hypertables (**3x** query throughput across **1B+ rows**) and cut Mean Time to Recovery by **55%** with circuit breakers and DLQ replay workers.
+- **FinTech Event Routing at Scale** *(Malastare / Sino HK, 2015–2021)* — Replaced brittle synchronous pipelines with `AWS Kinesis` + `Redis` buffering (**2,000+ RPS**, zero message loss), enforced strict `DynamoDB` idempotency, and built async double-entry ledger reconciliation cutting settlement windows by **60%**.
+- **Sub-5ms Trading Systems** *(APAC Prop Desks, Shanghai & Seoul, 2010–2015)* — Engineered algorithmic pricing engines in `Python` handling **$50M+ daily quoting volume**, tuning Linux sockets (`TCP_NODELAY`, `epoll`) for **99.99%** feed availability.
 
 ---
 
-### ⚙️ Core Tech Stack
+### Core Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python_3.11+-0B1320?style=for-the-badge&logo=python&logoColor=E0B56C" alt="Python"/>
@@ -57,12 +46,11 @@ Principal Software Engineer with **12+ years** building mission-critical distrib
   <img src="https://img.shields.io/badge/Terraform-0B1320?style=for-the-badge&logo=terraform&logoColor=E0B56C" alt="Terraform"/>
   <img src="https://img.shields.io/badge/OpenTelemetry-0B1320?style=for-the-badge&logo=opentelemetry&logoColor=5EEAD4" alt="OpenTelemetry"/>
   <img src="https://img.shields.io/badge/Datadog-0B1320?style=for-the-badge&logo=datadog&logoColor=E07A5F" alt="Datadog"/>
-  <img src="https://img.shields.io/badge/PyTorch-0B1320?style=for-the-badge&logo=pytorch&logoColor=E07A5F" alt="PyTorch"/>
 </p>
 
 ---
 
-### 📊 GitHub Activity
+### GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=2series&background=0B1320&border=E0B56C&stroke=1E293B&ring=5EEAD4&fire=E07A5F&currStreakNum=EFE9DE&sideNums=EFE9DE&currStreakLabel=E0B56C&sideLabels=E0B56C&dates=94A3B8" alt="Rihad's GitHub Streak" />
