@@ -12,15 +12,18 @@
   <a href="mailto:rihadv021@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1320?style=for-the-badge&logo=gmail&logoColor=E07A5F&labelColor=17253B" alt="Email"/></a>
 </p>
 
-> **TL;DR:** Twelve years across prop trading desks, Tier-1 banking, and FinTech taught me one rule: **complexity is easy, boring reliability under load is hard.** I build high-throughput Python / FastAPI backends, event-driven streaming (Kafka / AWS Kinesis), and deterministic LangGraph / MCP agent runtimes that stay under **15ms p99** at **2 TB/hr**. Based in South Africa (`UTC+2`), working remote across **UK / EU / US EST**.
+> **TL;DR:** Anyone can spin up 40 AI agents and pray. Getting them to stop hallucinating, stop torching your token bill, and survive real traffic? **That’s what I do.**
+>
+> I’m Rihad. 12 years building systems where a bug actually costs real money—$50M/day trading engines, Tier-1 bank databases drowning in deadlocks, FinTech event routers, and now production agent runtimes that obey their contracts. South Africa (`UTC+2`) · remote across **UK / EU / US EST**.
 
 ---
 
-### How I Build
+### Rules I Don't Bend
 
-- **No silent tool failures in AI.** Every LangGraph step and MCP tool call runs behind strict Pydantic I/O contracts and state checkpoints—if a model drifts, the runtime catches it before production sees it.
-- **Backpressure beats heroics.** Decouple burst ingestion (Kafka / Kinesis) from stateful writes (TimescaleDB / Redis), enforce idempotency keys at the boundary, and build DLQ replay before you need it at 3 AM.
-- **Zero-trust & observable from commit one.** Secrets inject at runtime via Vault, schema drift blocks CI via Great Expectations, and every span carries OpenTelemetry latency and token telemetry.
+- **Kill runaway swarms before they kill your bill.** 23 agents chasing one bug isn’t velocity—it’s expensive chaos. Small orchestrators, hard spend caps, strict checkpoints, ruthless pruning.
+- **Models don’t get the benefit of the doubt.** Every LangGraph node and MCP tool call sits behind strict Pydantic schemas. Garbage output gets rejected at the boundary before a user ever sees it.
+- **If it wakes someone up at 3 AM, make it boring.** Decouple burst ingestion (Kafka / Kinesis) from stateful writes (TimescaleDB / Redis), put idempotency keys on everything, and trace every millisecond and token with OpenTelemetry.
+- **Taste beats hype.** Read the diff, benchmark the p99, delete what feels bloated, ship what actually holds up.
 
 ---
 
@@ -38,25 +41,30 @@ flowchart LR
 
 ---
 
-### What I'm Building Now
+### What I'm Building Right Now
 
-- **Enterprise Agentic Runtimes & MCP Servers** *(Applied Systems Lab)* — Multi-step enterprise workflows with deterministic schema validation, hybrid retrieval (pgvector + Pinecone), and token telemetry cutting inference compute overhead by **28%**.
-- [**async-ml-inference-redis-engine**](https://github.com/2series/async-ml-inference-redis-engine) — Non-blocking ML inference gateway returning `HTTP 202` UUID task tokens in **sub-5ms**, backed by a Redis TTL result broker (`ex=600`).
-- [**enterprise-mlops-devsecops-pipeline**](https://github.com/2series/enterprise-mlops-devsecops-pipeline) — 3-stage blocking release gate with runtime HashiCorp Vault (KV v2) secret injection, Great Expectations PR validation, and MLflow + PostgreSQL + SeaweedFS (S3) model promotion.
+- **Agentic runtimes that don’t go rogue** *(Applied Systems Lab)* — Multi-step LangGraph workflows and custom MCP servers that don’t silently choke on weird tool payloads. Wired up hybrid retrieval (pgvector + Pinecone) and live token telemetry—**cut compute burn by 28%**.
+- [**async-ml-inference-redis-engine**](https://github.com/2series/async-ml-inference-redis-engine) — Blocking HTTP threads on ML inference kills APIs. So I stopped blocking: hand back an `HTTP 202` + UUID ticket in **under 5ms**, let the worker grind, serve the result out of Redis (`ex=600`).
+- [**enterprise-mlops-devsecops-pipeline**](https://github.com/2series/enterprise-mlops-devsecops-pipeline) — Zero `.env` files floating around. Secrets inject live from HashiCorp Vault (KV v2), bad data gets blocked at the PR by Great Expectations, and approved models roll straight through MLflow + SeaweedFS (S3).
 
-### Before That
+### Receipts (Before This)
 
-- **Tier-1 Banking Infrastructure** *(Systemiclogic, 2021–2022)* — Inherited deadlock-prone PostgreSQL monoliths; led a zero-downtime migration to partitioned TimescaleDB hypertables (**3x** query throughput across **1B+ rows**) and cut MTTR by **55%** with circuit breakers and DLQ replay workers.
-- **FinTech Event Routing at Scale** *(Malastare / Sino HK, 2015–2021)* — Replaced brittle synchronous pipelines with AWS Kinesis + Redis buffering (**2,000+ RPS**, zero message loss), enforced strict DynamoDB idempotency, and built async double-entry ledger reconciliation cutting settlement windows by **60%**.
-- **Low-Latency Quantitative Systems** *(APAC Prop Desks, Shanghai & Seoul, 2010–2015)* — Engineered algorithmic pricing engines in Python handling **$50M+ daily quoting volume**, tuning Linux kernel sockets (`TCP_NODELAY`, `epoll`) for **sub-5ms** execution and **99.99%** feed uptime.
+- **Pulled a Tier-1 bank DB out of deadlock hell** *(Systemiclogic, 2021–2022)* — Inherited a monolithic Postgres setup constantly locking up. Moved **1B+ rows** onto partitioned TimescaleDB **with zero downtime** (**3x faster**), then slashed MTTR by **55%** with circuit breakers and DLQ replay.
+- **Stopped a FinTech from dropping money** *(Malastare / Sino HK, 2015–2021)* — Ripped out fragile sync pipes for AWS Kinesis + Redis (**2,000+ RPS**, zero lost events), locked down DynamoDB idempotency, survived regional AWS outages at **99.95% uptime**, and shrunk nightly settlement by **60%**.
+- **Built sub-5ms trading engines in Asia** *(Prop Desks, Shanghai & Seoul, 2010–2015)* — Tuned raw Linux sockets (`TCP_NODELAY`, `epoll`) so Python pricing engines could eat **$50M+ a day** at **99.99% feed uptime** when markets went sideways.
 
 ---
 
-### Core Stack
+### Tools I Actually Trust
 
-| Area | Tools |
+| Layer | Stack |
 |---|---|
-| **Languages & APIs** | Python 3.11+ · FastAPI · AsyncIO · TypeScript · gRPC · Pydantic |
-| **AI & Streaming** | LangGraph · MCP · pgvector · Pinecone · Apache Kafka · AWS Kinesis |
-| **Data & State** | PostgreSQL · TimescaleDB · Redis · DynamoDB · MongoDB |
-| **Cloud & Ops** | AWS · Kubernetes (EKS/AKS) · Docker · Terraform · OpenTelemetry · Datadog · Vault |
+| **Code & APIs** | Python 3.11+ · FastAPI · AsyncIO · TypeScript · gRPC · Pydantic |
+| **AI & Streams** | LangGraph · MCP · pgvector · Pinecone · Apache Kafka · AWS Kinesis |
+| **State & Data** | PostgreSQL · TimescaleDB · Redis · DynamoDB · MongoDB |
+| **Infra & Eyes** | AWS · Kubernetes (EKS/AKS) · Docker · Terraform · OpenTelemetry · Datadog · Vault |
+
+---
+
+Got a gnarly backend, an agent swarm lighting cash on fire, or a latency spike nobody wants to touch?
+**[Grab 15 minutes on my calendar →](https://cal.com/rihad-variawa)** *(No slides. No fluff. Just talk shop.)*
