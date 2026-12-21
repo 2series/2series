@@ -1,23 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="465" viewBox="0 0 880 465">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
   <defs>
     <linearGradient id="rivieraBorder" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#e0b56c"/>
       <stop offset="50%" stop-color="#5eead4"/>
       <stop offset="100%" stop-color="#e07a5f"/>
     </linearGradient>
-    <radialGradient id="rivieraGlow" cx="22%" cy="55%" r="48%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#e0b56c" stop-opacity="0.05"/>
+    <radialGradient id="rivieraGlow" cx="22%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#e0b56c" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0b1320" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#e0b56c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="portholeClip">
+      <circle cx="200" cy="222" r="172"/>
+    </clipPath>
   </defs>
+
   <style>
     text {
       font-family: "JetBrains Mono", "Fira Code", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 12px;
       white-space: pre;
     }
-    .ascii-row { font-size: 10.8px; }
+    .ascii-row { font-size: 10.5px; }
     .header { fill: #f7f3eb; font-weight: 700; letter-spacing: 0.4px; }
     .section { fill: #e07a5f; font-weight: 700; font-size: 11px; letter-spacing: 1.5px; }
     .key { fill: #e0b56c; font-weight: 500; }
@@ -27,78 +36,116 @@
     .status-txt { fill: #94a3b8; font-size: 10px; letter-spacing: 0.4px; }
   </style>
 
-  <rect x="1.5" y="1.5" width="877" height="462" rx="8" fill="#0b1320" stroke="url(#rivieraBorder)" stroke-width="1.5"/>
-  <rect x="2" y="2" width="876" height="461" rx="7" fill="url(#rivieraGlow)"/>
+  <!-- Base Frame & Ambient Glow -->
+  <rect x="1.5" y="1.5" width="897" height="477" rx="10" fill="#0b1320" stroke="url(#rivieraBorder)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="476" rx="9" fill="url(#rivieraGlow)"/>
 
-  <g class="ascii-row" xml:space="preserve">
-    <text x="24" y="48"><tspan fill="#64748b">       .             .        .                  .    </tspan></text>
-    <text x="24" y="62"><tspan fill="#64748b">               .  </tspan><tspan fill="#e07a5f">:+</tspan><tspan fill="#e0b56c">?*</tspan><tspan fill="#e07a5f">++:</tspan><tspan fill="#64748b">:</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#e0b56c">+</tspan><tspan fill="#e07a5f">++;:</tspan><tspan fill="#64748b">:</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">.                   </tspan></text>
-    <text x="24" y="76"><tspan fill="#64748b">          .    </tspan><tspan fill="#38bdf8">,</tspan><tspan fill="#64748b">.</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#e0b56c">*S%</tspan><tspan fill="#e07a5f">:;</tspan><tspan fill="#e0b56c">?</tspan><tspan fill="#cbd5e1">?</tspan><tspan fill="#e0b56c">*+</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">;::..,,,                  </tspan></text>
-    <text x="24" y="90"><tspan fill="#64748b">          .     </tspan><tspan fill="#e07a5f">:;</tspan><tspan fill="#64748b">,</tspan><tspan fill="#e07a5f">;;</tspan><tspan fill="#64748b">,,;,</tspan><tspan fill="#e07a5f">+</tspan><tspan fill="#64748b">,..,</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">:..,</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">:                 </tspan></text>
-    <text x="24" y="104"><tspan fill="#64748b">                ,,      .</tspan><tspan fill="#38bdf8">+</tspan><tspan fill="#64748b">,.  .;</tspan><tspan fill="#5eead4">*</tspan><tspan fill="#38bdf8">:;;</tspan><tspan fill="#64748b">.,,         .     </tspan></text>
-    <text x="24" y="118"><tspan fill="#64748b">          .      .</tspan><tspan fill="#38bdf8">,..:**+,.</tspan><tspan fill="#64748b">;:..,</tspan><tspan fill="#38bdf8">+</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">.</tspan><tspan fill="#64748b">.</tspan><tspan fill="#38bdf8">+</tspan><tspan fill="#64748b">.</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">,.         .   </tspan></text>
-    <text x="24" y="132"><tspan fill="#64748b">               .,</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">.</tspan><tspan fill="#38bdf8">.;;;,,</tspan><tspan fill="#64748b">.</tspan><tspan fill="#38bdf8">,*</tspan><tspan fill="#e0b56c">*</tspan><tspan fill="#e07a5f">:  </tspan><tspan fill="#64748b"> </tspan><tspan fill="#38bdf8">;; </tspan><tspan fill="#64748b">:</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">;</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#64748b">.            </tspan></text>
-    <text x="24" y="146"><tspan fill="#64748b">             ,</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">;:</tspan><tspan fill="#38bdf8">,,::</tspan><tspan fill="#64748b">..:</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#e0b56c">*</tspan><tspan fill="#64748b">;</tspan><tspan fill="#38bdf8">:;</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#38bdf8">: </tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">;</tspan><tspan fill="#5eead4">%</tspan><tspan fill="#38bdf8">: </tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">;</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">.      .    </tspan></text>
-    <text x="24" y="160"><tspan fill="#64748b">  .         .,</tspan><tspan fill="#38bdf8">:;;:.</tspan><tspan fill="#64748b">   ,</tspan><tspan fill="#5eead4">?SS%</tspan><tspan fill="#38bdf8">:;*,</tspan><tspan fill="#64748b">.</tspan><tspan fill="#38bdf8">*+++</tspan><tspan fill="#64748b">::</tspan><tspan fill="#38bdf8">:;+;</tspan><tspan fill="#64748b">.           </tspan></text>
-    <text x="24" y="174"><tspan fill="#64748b">      .     ,</tspan><tspan fill="#38bdf8">;:         ,*</tspan><tspan fill="#e0b56c">?</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">,+</tspan><tspan fill="#5eead4">*%</tspan><tspan fill="#38bdf8">*;:,,,.;;,  </tspan><tspan fill="#64748b">          </tspan></text>
-    <text x="24" y="188"><tspan fill="#64748b">            .</tspan><tspan fill="#38bdf8">,  </tspan><tspan fill="#64748b">.      .,</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">.:</tspan><tspan fill="#64748b">:</tspan><tspan fill="#cbd5e1">++</tspan><tspan fill="#e0b56c">?**</tspan><tspan fill="#64748b">,,</tspan><tspan fill="#e07a5f">;:</tspan><tspan fill="#38bdf8">+:    </tspan><tspan fill="#64748b">.        </tspan></text>
-    <text x="24" y="202"><tspan fill="#64748b">                       </tspan><tspan fill="#e07a5f">+</tspan><tspan fill="#64748b">,,:</tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#64748b">,....,:. .  </tspan><tspan fill="#38bdf8">+             </tspan></text>
-    <text x="24" y="216"><tspan fill="#64748b">                       </tspan><tspan fill="#e07a5f">+</tspan><tspan fill="#64748b">:   .</tspan><tspan fill="#38bdf8">;:</tspan><tspan fill="#64748b">.    .</tspan><tspan fill="#38bdf8">:;;;             </tspan></text>
-    <text x="24" y="230"><tspan fill="#64748b">                       ::.</tspan><tspan fill="#38bdf8">**</tspan><tspan fill="#64748b">;</tspan><tspan fill="#38bdf8">;*++</tspan><tspan fill="#5eead4">*</tspan><tspan fill="#38bdf8">;+</tspan><tspan fill="#5eead4">??</tspan><tspan fill="#38bdf8">*;</tspan><tspan fill="#64748b">.             </tspan></text>
-    <text x="24" y="244"><tspan fill="#64748b">                     .:.</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">:</tspan><tspan fill="#5eead4">?%%?</tspan><tspan fill="#38bdf8">*,,;+*:</tspan><tspan fill="#64748b">.                </tspan></text>
-    <text x="24" y="258"><tspan fill="#64748b">    . .   .         ,</tspan><tspan fill="#38bdf8"> .,+</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#5eead4">?%%S?</tspan><tspan fill="#38bdf8">+::.     </tspan><tspan fill="#64748b">,,          . </tspan></text>
-    <text x="24" y="272"><tspan fill="#64748b">          </tspan><tspan fill="#38bdf8">.        </tspan><tspan fill="#64748b">.</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#38bdf8">.:*</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">*+</tspan><tspan fill="#5eead4">?%?%</tspan><tspan fill="#38bdf8">;        </tspan><tspan fill="#64748b">..          . </tspan></text>
-    <text x="24" y="286"><tspan fill="#64748b">               .    ,:</tspan><tspan fill="#38bdf8">,;</tspan><tspan fill="#5eead4">??</tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#5eead4">%#%</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#64748b">;                .     </tspan></text>
-    <text x="24" y="300"><tspan fill="#64748b">           .       </tspan><tspan fill="#38bdf8">  .:</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#64748b">: </tspan><tspan fill="#38bdf8">,</tspan><tspan fill="#cbd5e1">*</tspan><tspan fill="#5eead4">S?</tspan><tspan fill="#38bdf8">+,.                    </tspan></text>
-    <text x="24" y="314"><tspan fill="#64748b">                  </tspan><tspan fill="#38bdf8">,..;;</tspan><tspan fill="#64748b">,</tspan><tspan fill="#e07a5f">:;+;:</tspan><tspan fill="#64748b">;</tspan><tspan fill="#5eead4">S</tspan><tspan fill="#38bdf8">+:....       </tspan><tspan fill="#64748b">          </tspan></text>
-    <text x="24" y="328"><tspan fill="#64748b">             </tspan><tspan fill="#38bdf8">.  ..:,,+</tspan><tspan fill="#5eead4">*</tspan><tspan fill="#cbd5e1">?</tspan><tspan fill="#5eead4">#</tspan><tspan fill="#e0b56c">%*S#</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">,,:,,,,       </tspan><tspan fill="#64748b">.   .     </tspan></text>
-    <text x="24" y="342"><tspan fill="#64748b">              </tspan><tspan fill="#38bdf8">..,,;;+;+</tspan><tspan fill="#5eead4">S%</tspan><tspan fill="#64748b">;.</tspan><tspan fill="#cbd5e1">?</tspan><tspan fill="#5eead4">S</tspan><tspan fill="#38bdf8">*:;+++;:..    </tspan><tspan fill="#64748b">         . </tspan></text>
-    <text x="24" y="356"><tspan fill="#64748b">      . </tspan><tspan fill="#38bdf8">.    .,::;**</tspan><tspan fill="#5eead4">?*?%S</tspan><tspan fill="#cbd5e1">?*?</tspan><tspan fill="#5eead4">??</tspan><tspan fill="#38bdf8">;+</tspan><tspan fill="#5eead4">????</tspan><tspan fill="#38bdf8">*;:...            </tspan></text>
-    <text x="24" y="370"><tspan fill="#64748b">        </tspan><tspan fill="#38bdf8">.....;;;+</tspan><tspan fill="#5eead4">?S###</tspan><tspan fill="#f7f3eb">#@#####</tspan><tspan fill="#5eead4">####SSSS?</tspan><tspan fill="#38bdf8">+,..            </tspan></text>
-    <text x="24" y="384"><tspan fill="#64748b">          </tspan><tspan fill="#38bdf8">.;</tspan><tspan fill="#5eead4">?%%S##</tspan><tspan fill="#f7f3eb">@@@@@@@@@@@@@@@@@@@</tspan><tspan fill="#5eead4">#S</tspan><tspan fill="#38bdf8">+:.      </tspan><tspan fill="#64748b">..    </tspan></text>
-    <text x="24" y="398"><tspan fill="#64748b">         </tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#5eead4">%#</tspan><tspan fill="#f7f3eb">@@@#SS</tspan><tspan fill="#5eead4">%??</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#cbd5e1">++</tspan><tspan fill="#38bdf8">+</tspan><tspan fill="#cbd5e1">;++</tspan><tspan fill="#38bdf8">;</tspan><tspan fill="#cbd5e1">+++*</tspan><tspan fill="#5eead4">???%S##S?</tspan><tspan fill="#38bdf8">;,    </tspan><tspan fill="#64748b">..    </tspan></text>
-    <text x="24" y="412"><tspan fill="#64748b">      </tspan><tspan fill="#38bdf8">.,*</tspan><tspan fill="#5eead4">%%*</tspan><tspan fill="#38bdf8">+:</tspan><tspan fill="#64748b">,.                     </tspan><tspan fill="#38bdf8">.</tspan><tspan fill="#64748b">.,</tspan><tspan fill="#38bdf8">:+*</tspan><tspan fill="#5eead4">*</tspan><tspan fill="#38bdf8">+:.       </tspan></text>
+  <!-- Rotating Dual Orbital Telemetry Rings -->
+  <circle cx="200" cy="222" r="186" fill="none" stroke="#e0b56c" stroke-width="1" stroke-dasharray="16 10 3 10" opacity="0.45">
+    <animateTransform attributeName="transform" type="rotate" from="0 200 222" to="360 200 222" dur="50s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="200" cy="222" r="176" fill="none" stroke="#5eead4" stroke-width="1" stroke-dasharray="42 26 6 26" opacity="0.35">
+    <animateTransform attributeName="transform" type="rotate" from="360 200 222" to="0 200 222" dur="34s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Clipped Cosmic Porthole: Twinkling Stars + Levitating Astronaut + Rising Thrusters -->
+  <g clip-path="url(#portholeClip)">
+    <circle cx="200" cy="222" r="172" fill="#070d17" opacity="0.55"/>
+    <circle cx="72" cy="112" r="1.3" fill="#f7f3eb"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="118" cy="78" r="1.1" fill="#5eead4"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="292" cy="86" r="1.5" fill="#e0b56c"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.8s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="332" cy="138" r="1.2" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="68" cy="286" r="1.4" fill="#e0b56c"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.9s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="334" cy="294" r="1.2" fill="#5eead4"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.3s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="110" cy="356" r="1.1" fill="#f7f3eb"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.5s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="288" cy="350" r="1.4" fill="#38bdf8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.8s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <rect x="138" y="388" width="1.8" height="12" rx="1" fill="#38bdf8"><animate attributeName="y" values="392;324" dur="2.1s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="2.1s" begin="0.0s" repeatCount="indefinite"/></rect>
+    <rect x="158" y="388" width="1.8" height="12" rx="1" fill="#5eead4"><animate attributeName="y" values="392;324" dur="1.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="178" y="388" width="1.8" height="12" rx="1" fill="#e0b56c"><animate attributeName="y" values="392;324" dur="2.3s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="2.3s" begin="0.2s" repeatCount="indefinite"/></rect>
+    <rect x="200" y="388" width="1.8" height="12" rx="1" fill="#5eead4"><animate attributeName="y" values="392;324" dur="1.7s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="1.7s" begin="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="222" y="388" width="1.8" height="12" rx="1" fill="#38bdf8"><animate attributeName="y" values="392;324" dur="2.0s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="2.0s" begin="0.4s" repeatCount="indefinite"/></rect>
+    <rect x="242" y="388" width="1.8" height="12" rx="1" fill="#e0b56c"><animate attributeName="y" values="392;324" dur="2.2s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="2.2s" begin="1.1s" repeatCount="indefinite"/></rect>
+    <rect x="262" y="388" width="1.8" height="12" rx="1" fill="#5eead4"><animate attributeName="y" values="392;324" dur="1.9s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.85;0" dur="1.9s" begin="0.7s" repeatCount="indefinite"/></rect>
+    <g class="ascii-row" xml:space="preserve">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3.5; 0,0" dur="4.2s" repeatCount="indefinite"/>
+      <text x="49" y="76"><tspan fill="#64748b">      .           ..      ...                   </tspan></text>
+      <text x="49" y="89"><tspan fill="#64748b">             . .</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#e0b56c">??**</tspan><tspan fill="#e07a5f">+;+</tspan><tspan fill="#e0b56c">**</tspan><tspan fill="#e07a5f">;:</tspan><tspan fill="#64748b">,</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">,                 </tspan></text>
+      <text x="49" y="102"><tspan fill="#64748b">         </tspan><tspan fill="#38bdf8">,   </tspan><tspan fill="#64748b">.,</tspan><tspan fill="#e07a5f">;+</tspan><tspan fill="#e0b56c">S+</tspan><tspan fill="#64748b">,</tspan><tspan fill="#e0b56c">*</tspan><tspan fill="#cbd5e1">*</tspan><tspan fill="#e0b56c">*</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">::</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">: .,,.               </tspan></text>
+      <text x="49" y="115"><tspan fill="#64748b">              ,</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#64748b">.,,.. </tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#64748b">,. ,:</tspan><tspan fill="#38bdf8">;,:</tspan><tspan fill="#64748b">;,.              </tspan></text>
+      <text x="49" y="128"><tspan fill="#64748b">               .</tspan><tspan fill="#38bdf8">.  ,::;,</tspan><tspan fill="#64748b">,. ,</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">,:,</tspan><tspan fill="#64748b">.,          .  </tspan></text>
+      <text x="49" y="141"><tspan fill="#64748b">              .</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">,;++;.,*</tspan><tspan fill="#e07a5f">+</tspan><tspan fill="#64748b">. .</tspan><tspan fill="#38bdf8">;; ;+</tspan><tspan fill="#64748b">::</tspan><tspan fill="#38bdf8">,           </tspan></text>
+      <text x="49" y="154"><tspan fill="#64748b">            ,</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">:,</tspan><tspan fill="#38bdf8">.::</tspan><tspan fill="#64748b">..:</tspan><tspan fill="#e07a5f">+</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">;</tspan><tspan fill="#cbd5e1">;</tspan><tspan fill="#64748b">;</tspan><tspan fill="#38bdf8">. :</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">: ;</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#64748b">::,     ..   </tspan></text>
+      <text x="49" y="167"><tspan fill="#64748b">  .        .</tspan><tspan fill="#38bdf8">:;;:.</tspan><tspan fill="#64748b">.  </tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#5eead4">SS%</tspan><tspan fill="#38bdf8">:;+.;*++</tspan><tspan fill="#64748b">:,</tspan><tspan fill="#38bdf8">:;+,      </tspan><tspan fill="#64748b">.   </tspan></text>
+      <text x="49" y="180"><tspan fill="#64748b">     .     </tspan><tspan fill="#38bdf8">:;        .+</tspan><tspan fill="#e0b56c">*</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">,*</tspan><tspan fill="#5eead4">?%</tspan><tspan fill="#38bdf8">+:,,,,+:           </tspan></text>
+      <text x="49" y="193"><tspan fill="#64748b">           .  .     .,</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">,:</tspan><tspan fill="#64748b">:;</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#e0b56c">**</tspan><tspan fill="#64748b">,,</tspan><tspan fill="#e07a5f">::</tspan><tspan fill="#38bdf8">;    </tspan><tspan fill="#64748b">.       </tspan></text>
+      <text x="49" y="206"><tspan fill="#64748b">                    ::.,,... ..    </tspan><tspan fill="#38bdf8">:,           </tspan></text>
+      <text x="49" y="219"><tspan fill="#64748b">                    ,</tspan><tspan fill="#e07a5f">+ </tspan><tspan fill="#38bdf8">,,</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">+;,:,.;**+</tspan><tspan fill="#64748b">.           </tspan></text>
+      <text x="49" y="232"><tspan fill="#64748b">                   .,:,</tspan><tspan fill="#5eead4">?%*</tspan><tspan fill="#38bdf8">+*:+*</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">*:,             </tspan></text>
+      <text x="49" y="245"><tspan fill="#64748b">    .           . .. :</tspan><tspan fill="#cbd5e1">;</tspan><tspan fill="#5eead4">?%%%</tspan><tspan fill="#38bdf8">+,:,.    </tspan><tspan fill="#64748b">.         . </tspan></text>
+      <text x="49" y="258"><tspan fill="#64748b">        .</tspan><tspan fill="#38bdf8">.       </tspan><tspan fill="#64748b">,:</tspan><tspan fill="#38bdf8">.;</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#38bdf8">*+</tspan><tspan fill="#5eead4">%%??</tspan><tspan fill="#64748b">,      .,         . </tspan></text>
+      <text x="49" y="271"><tspan fill="#64748b">             .    :</tspan><tspan fill="#38bdf8">,:</tspan><tspan fill="#5eead4">?%</tspan><tspan fill="#38bdf8">;</tspan><tspan fill="#5eead4">%#?</tspan><tspan fill="#38bdf8">*</tspan><tspan fill="#64748b">.              .    </tspan></text>
+      <text x="49" y="284"><tspan fill="#64748b">          .        </tspan><tspan fill="#38bdf8">,</tspan><tspan fill="#64748b">,</tspan><tspan fill="#38bdf8">,</tspan><tspan fill="#64748b">: </tspan><tspan fill="#38bdf8">,</tspan><tspan fill="#cbd5e1">*</tspan><tspan fill="#5eead4">S*</tspan><tspan fill="#38bdf8">;.                  </tspan></text>
+      <text x="49" y="297"><tspan fill="#64748b">                </tspan><tspan fill="#38bdf8">,,,+</tspan><tspan fill="#64748b">:</tspan><tspan fill="#e07a5f">;+</tspan><tspan fill="#e0b56c">**</tspan><tspan fill="#e07a5f">:</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#38bdf8">*:.,..      </tspan><tspan fill="#64748b">.        </tspan></text>
+      <text x="49" y="310"><tspan fill="#64748b">              </tspan><tspan fill="#38bdf8">.,:::+</tspan><tspan fill="#5eead4">%S</tspan><tspan fill="#f7f3eb">?</tspan><tspan fill="#e07a5f">;</tspan><tspan fill="#e0b56c">S</tspan><tspan fill="#5eead4">S</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">,::::,          </tspan><tspan fill="#64748b">.    </tspan></text>
+      <text x="49" y="323"><tspan fill="#64748b">            </tspan><tspan fill="#38bdf8">.,,:++*;</tspan><tspan fill="#5eead4">?%</tspan><tspan fill="#cbd5e1">+</tspan><tspan fill="#64748b">:</tspan><tspan fill="#5eead4">??</tspan><tspan fill="#38bdf8">+:***+;,. .           </tspan></text>
+      <text x="49" y="336"><tspan fill="#64748b">     . </tspan><tspan fill="#38bdf8">... .::;+</tspan><tspan fill="#5eead4">?%SS</tspan><tspan fill="#f7f3eb">S#SS%</tspan><tspan fill="#5eead4">%%?SS%%%</tspan><tspan fill="#38bdf8">*:..           </tspan></text>
+      <text x="49" y="349"><tspan fill="#64748b">         </tspan><tspan fill="#38bdf8">.:*</tspan><tspan fill="#5eead4">*?%#</tspan><tspan fill="#f7f3eb">#@@@@@@@@@@@@@@#</tspan><tspan fill="#5eead4">#S?</tspan><tspan fill="#38bdf8">:.           </tspan></text>
+      <text x="49" y="362"><tspan fill="#64748b">        </tspan><tspan fill="#38bdf8">:</tspan><tspan fill="#5eead4">?#</tspan><tspan fill="#f7f3eb">@@###S%%</tspan><tspan fill="#cbd5e1">??</tspan><tspan fill="#5eead4">?</tspan><tspan fill="#cbd5e1">***</tspan><tspan fill="#5eead4">*</tspan><tspan fill="#cbd5e1">???</tspan><tspan fill="#f7f3eb">%%S</tspan><tspan fill="#5eead4">S</tspan><tspan fill="#f7f3eb">#</tspan><tspan fill="#5eead4">#S?</tspan><tspan fill="#38bdf8">;.    ,    </tspan></text>
+      <text x="49" y="375"><tspan fill="#64748b">      </tspan><tspan fill="#38bdf8">,+</tspan><tspan fill="#5eead4">%%?</tspan><tspan fill="#38bdf8">+</tspan><tspan fill="#64748b">:,.                 .</tspan><tspan fill="#38bdf8">,</tspan><tspan fill="#64748b">,:</tspan><tspan fill="#38bdf8">+**+,       </tspan></text>
+    </g>
   </g>
 
+  <!-- Right Column Specs + Blinking Terminal Cursor -->
   <g xml:space="preserve">
-    <text x="415" y="36"><tspan class="header">rihad@github</tspan> <tspan class="rule">─────────────────────────────────────────────</tspan></text>
-    <text x="415" y="58"><tspan class="key">OS:</tspan><tspan class="dots">...........................................</tspan><tspan class="val">macOS, Linux</tspan></text>
-    <text x="415" y="74"><tspan class="key">Uptime.GitHub:</tspan><tspan class="dots">..................................</tspan><tspan class="val">since 2018</tspan></text>
-    <text x="415" y="90"><tspan class="key">Role:</tspan><tspan class="dots">..........................</tspan><tspan class="val">Principal Software Engineer</tspan></text>
-    <text x="415" y="106"><tspan class="key">Focus:</tspan><tspan class="dots">............................</tspan><tspan class="val">Distributed Systems &amp; AI</tspan></text>
-    <text x="415" y="122"><tspan class="key">Location:</tspan><tspan class="dots">............................</tspan><tspan class="val">London / South Africa</tspan></text>
-    <text x="415" y="148"><tspan class="key">Languages:</tspan><tspan class="dots">.........................</tspan><tspan class="val">Python, TypeScript, SQL</tspan></text>
-    <text x="415" y="164"><tspan class="key">Backend:</tspan><tspan class="dots">.....................</tspan><tspan class="val">FastAPI, AsyncIO, gRPC, Kafka</tspan></text>
-    <text x="415" y="180"><tspan class="key">AI.Stack:</tspan><tspan class="dots">....................</tspan><tspan class="val">LangGraph, MCP, pgvector, RAG</tspan></text>
-    <text x="415" y="196"><tspan class="key">Cloud:</tspan><tspan class="dots">.....................</tspan><tspan class="val">AWS, K8s (EKS), Docker, Kinesis</tspan></text>
-    <text x="415" y="212"><tspan class="key">Data:</tspan><tspan class="dots">.......................</tspan><tspan class="val">PostgreSQL, TimescaleDB, Redis</tspan></text>
-    <text x="415" y="228"><tspan class="key">Observability:</tspan><tspan class="dots">.............</tspan><tspan class="val">OpenTelemetry, Datadog, Grafana</tspan></text>
-    <text x="415" y="256" class="section">EXPERIENCE &amp; SCALE</text>
-    <text x="415" y="273"><tspan class="key">Throughput:</tspan><tspan class="dots">.......................</tspan><tspan class="val">2 TB/hr | 2M+ daily reqs</tspan></text>
-    <text x="415" y="289"><tspan class="key">Latency.p99:</tspan><tspan class="dots">....................</tspan><tspan class="val">sub-15ms DB | sub-5ms exec</tspan></text>
-    <text x="415" y="305"><tspan class="key">Experience:</tspan><tspan class="dots">.........................</tspan><tspan class="val">12+ yrs (FinTech &amp; AI)</tspan></text>
-    <text x="415" y="333" class="section">CONTACT</text>
-    <text x="415" y="350"><tspan class="key">Email:</tspan><tspan class="dots">.................................</tspan><tspan class="val">rihadv021@gmail.com</tspan></text>
-    <text x="415" y="366"><tspan class="key">Portfolio:</tspan><tspan class="dots">...........................</tspan><tspan class="val">rihadvariawa.carrd.co</tspan></text>
-    <text x="415" y="382"><tspan class="key">LinkedIn:</tspan><tspan class="dots">..................................</tspan><tspan class="val">in/rihadvariawa</tspan></text>
-    <text x="415" y="408" class="section">GITHUB STATS</text>
-    <text x="415" y="424"><tspan class="key">Repos:</tspan><tspan class="dots">..................</tspan><tspan class="val">470</tspan>    <tspan class="key">Stars:</tspan><tspan class="dots">...................</tspan><tspan class="val">38</tspan></text>
-    <text x="415" y="440"><tspan class="key">Contribs:</tspan><tspan class="dots">................</tspan><tspan class="val">21</tspan>    <tspan class="key">Followers:</tspan><tspan class="dots">...............</tspan><tspan class="val">13</tspan></text>
+    <text x="425" y="36"><tspan class="header">rihad@github</tspan>  <tspan class="rule">────────────────────────────────────────────</tspan></text>
+    <text x="425" y="58"><tspan class="key">OS:</tspan><tspan class="dots">...........................................</tspan><tspan class="val">macOS, Linux</tspan></text>
+    <text x="425" y="74"><tspan class="key">Uptime.GitHub:</tspan><tspan class="dots">..................................</tspan><tspan class="val">since 2018</tspan></text>
+    <text x="425" y="90"><tspan class="key">Role:</tspan><tspan class="dots">..........................</tspan><tspan class="val">Principal Software Engineer</tspan></text>
+    <text x="425" y="106"><tspan class="key">Focus:</tspan><tspan class="dots">............................</tspan><tspan class="val">Distributed Systems &amp; AI</tspan></text>
+    <text x="425" y="122"><tspan class="key">Location:</tspan><tspan class="dots">............................</tspan><tspan class="val">London / South Africa</tspan></text>
+    <text x="425" y="146"><tspan class="key">Languages:</tspan><tspan class="dots">.........................</tspan><tspan class="val">Python, TypeScript, SQL</tspan></text>
+    <text x="425" y="162"><tspan class="key">Backend:</tspan><tspan class="dots">.....................</tspan><tspan class="val">FastAPI, AsyncIO, gRPC, Kafka</tspan></text>
+    <text x="425" y="178"><tspan class="key">AI.Stack:</tspan><tspan class="dots">....................</tspan><tspan class="val">LangGraph, MCP, pgvector, RAG</tspan></text>
+    <text x="425" y="194"><tspan class="key">Cloud:</tspan><tspan class="dots">.....................</tspan><tspan class="val">AWS, K8s (EKS), Docker, Kinesis</tspan></text>
+    <text x="425" y="210"><tspan class="key">Data:</tspan><tspan class="dots">.......................</tspan><tspan class="val">PostgreSQL, TimescaleDB, Redis</tspan></text>
+    <text x="425" y="226"><tspan class="key">Observability:</tspan><tspan class="dots">.............</tspan><tspan class="val">OpenTelemetry, Datadog, Grafana</tspan></text>
+    <text x="425" y="254" class="section">EXPERIENCE &amp; SCALE</text>
+    <text x="425" y="271"><tspan class="key">Throughput:</tspan><tspan class="dots">.......................</tspan><tspan class="val">2 TB/hr | 2M+ daily reqs</tspan></text>
+    <text x="425" y="287"><tspan class="key">Latency.p99:</tspan><tspan class="dots">....................</tspan><tspan class="val">sub-15ms DB | sub-5ms exec</tspan></text>
+    <text x="425" y="303"><tspan class="key">Experience:</tspan><tspan class="dots">.........................</tspan><tspan class="val">12+ yrs (FinTech &amp; AI)</tspan></text>
+    <text x="425" y="331" class="section">CONTACT</text>
+    <text x="425" y="348"><tspan class="key">Email:</tspan><tspan class="dots">.................................</tspan><tspan class="val">rihadv021@gmail.com</tspan></text>
+    <text x="425" y="364"><tspan class="key">Portfolio:</tspan><tspan class="dots">...........................</tspan><tspan class="val">rihadvariawa.carrd.co</tspan></text>
+    <text x="425" y="380"><tspan class="key">LinkedIn:</tspan><tspan class="dots">..................................</tspan><tspan class="val">in/rihadvariawa</tspan></text>
+    <text x="425" y="406" class="section">GITHUB STATS (LIVE)</text>
+    <text x="425" y="422"><tspan class="key">Repos:</tspan><tspan class="dots">..................</tspan><tspan class="val">470</tspan>    <tspan class="key">Stars:</tspan><tspan class="dots">...................</tspan><tspan class="val">38</tspan></text>
+    <text x="425" y="438"><tspan class="key">Pull Reqs:</tspan><tspan class="dots">...............</tspan><tspan class="val">56</tspan>    <tspan class="key">Followers:</tspan><tspan class="dots">...............</tspan><tspan class="val">13</tspan></text>
+    <text x="425" y="454"><tspan class="key">Latest.Ship:</tspan><tspan class="dots">....................................</tspan><tspan class="val">bank-agent</tspan></text>
   </g>
+  <rect x="514" y="26" width="7" height="13" rx="1" fill="#5eead4">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
 
-  <g transform="translate(26, 444)">
+  <!-- Subtle HUD Scanline Sweep -->
+  <rect x="2" y="10" width="896" height="1.5" fill="url(#scanGrad)" opacity="0.24">
+    <animate attributeName="y" values="10;468;10" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Live Pulsing Availability Beacon -->
+  <g transform="translate(26, 452)">
     <circle cx="5" cy="5" r="4" fill="#5eead4">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="16" y="9" class="status-txt">OPEN TO PRINCIPAL / STAFF REMOTE · EMEA · UK · US EST</text>
   </g>
 
-  <g transform="translate(715, 448)">
-    <rect x="0"   y="0" width="16" height="5" rx="2" fill="#17253b"/>
-    <rect x="20"  y="0" width="16" height="5" rx="2" fill="#38bdf8"/>
-    <rect x="40"  y="0" width="16" height="5" rx="2" fill="#5eead4"/>
-    <rect x="60"  y="0" width="16" height="5" rx="2" fill="#e0b56c"/>
-    <rect x="80"  y="0" width="16" height="5" rx="2" fill="#e07a5f"/>
-    <rect x="100" y="0" width="16" height="5" rx="2" fill="#efe9de"/>
+  <!-- Riviera Palette Swatch Bar -->
+  <g transform="translate(744, 463)">
+    <rect x="0"   y="0" width="16" height="4" rx="2" fill="#17253b"/>
+    <rect x="20"  y="0" width="16" height="4" rx="2" fill="#38bdf8"/>
+    <rect x="40"  y="0" width="16" height="4" rx="2" fill="#5eead4"/>
+    <rect x="60"  y="0" width="16" height="4" rx="2" fill="#e0b56c"/>
+    <rect x="80"  y="0" width="16" height="4" rx="2" fill="#e07a5f"/>
+    <rect x="100" y="0" width="16" height="4" rx="2" fill="#efe9de"/>
   </g>
 </svg>
