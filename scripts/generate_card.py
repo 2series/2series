@@ -1,4 +1,5 @@
 import os
+import re
 from io import BytesIO
 from html import escape
 import requests
@@ -16,7 +17,7 @@ def fetch_github_stats():
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
-    repos, followers, stars, prs = 470, 13, 38, 56
+    repos, followers, stars, contribs = 470, 13, 38, 323
     try:
         u = requests.get(f"https://api.github.com/users/{USERNAME}", headers=headers, timeout=10).json()
         repos = u.get("public_repos", repos)
@@ -26,9 +27,6 @@ def fetch_github_stats():
             query = """
             query($login: String!) {
               user(login: $login) {
-                pullRequests {
-                  totalCount
-                }
                 repositories(first: 100, ownerAffiliations: OWNER, orderBy: {field: STARGAZERS, direction: DESC}) {
                   nodes { stargazerCount }
                 }
@@ -43,12 +41,16 @@ def fetch_github_stats():
             ).json()
             user_data = gql.get("data", {}).get("user")
             if user_data:
-                prs = user_data["pullRequests"]["totalCount"]
                 stars = sum(n["stargazerCount"] for n in user_data["repositories"]["nodes"])
+
+        c_html = requests.get(f"https://github.com/users/{USERNAME}/contributions", timeout=10).text
+        m = re.search(r"([\d,]+)\s+contributions\s+in\s+the\s+last\s+year", c_html)
+        if m:
+            contribs = int(m.group(1).replace(",", ""))
     except Exception:
         pass
 
-    return repos, stars, prs, followers
+    return repos, stars, contribs, followers
 
 
 def pick_color(r, g, b, lum):
@@ -132,7 +134,7 @@ def stat_pair(y, k1, v1, k2, v2, col_w=27):
 
 
 def build_svg():
-    repos, stars, prs, followers = fetch_github_stats()
+    repos, stars, contribs, followers = fetch_github_stats()
     ascii_svg = avatar_to_svg_rows()
 
     right_rows = "\n".join([
@@ -158,7 +160,7 @@ def build_svg():
         kv_line(382, "LinkedIn:", "in/rihadvariawa"),
         '    <text x="415" y="408" class="section">GITHUB STATS</text>',
         stat_pair(424, "Repos:", repos, "Stars:", stars),
-        stat_pair(440, "Pull Reqs:", prs, "Followers:", followers),
+        stat_pair(440, "Contribs:", contribs, "Followers:", followers),
     ])
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="465" viewBox="0 0 880 465">
