@@ -12,7 +12,7 @@
   <a href="mailto:rihadv021@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1320?style=for-the-badge&logo=gmail&logoColor=E07A5F&labelColor=17253B" alt="Email"/></a>
 </p>
 
-> **TL;DR:** Twelve years across prop trading desks, Tier-1 banking, and FinTech taught me one rule: **complexity is easy—boring reliability under load is hard.** I build high-throughput Python / FastAPI backends, event-driven streaming (Kafka / AWS Kinesis), and deterministic LangGraph / MCP agent runtimes that stay under **15ms p99** at **2 TB/hr**. Based in South Africa (`UTC+2`), working remote across **UK / EU / US EST**.
+> **TL;DR:** Twelve years across prop trading desks, Tier-1 banking, and FinTech taught me one rule: **complexity is easy, boring reliability under load is hard.** I build high-throughput Python / FastAPI backends, event-driven streaming (Kafka / AWS Kinesis), and deterministic LangGraph / MCP agent runtimes that stay under **15ms p99** at **2 TB/hr**. Based in South Africa (`UTC+2`), working remote across **UK / EU / US EST**.
 
 ---
 
