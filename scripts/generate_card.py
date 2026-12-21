@@ -16,7 +16,7 @@ def fetch_github_stats():
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
-    repos, followers, stars, contribs = 497, 13, 107, 316
+    repos, followers, stars, prs = 470, 13, 38, 56
     try:
         u = requests.get(f"https://api.github.com/users/{USERNAME}", headers=headers, timeout=10).json()
         repos = u.get("public_repos", repos)
@@ -26,10 +26,10 @@ def fetch_github_stats():
             query = """
             query($login: String!) {
               user(login: $login) {
-                contributionsCollection {
-                  contributionCalendar { totalContributions }
+                pullRequests {
+                  totalCount
                 }
-                repositories(first: 100, ownerAffiliations: OWNER) {
+                repositories(first: 100, ownerAffiliations: OWNER, orderBy: {field: STARGAZERS, direction: DESC}) {
                   nodes { stargazerCount }
                 }
               }
@@ -43,32 +43,32 @@ def fetch_github_stats():
             ).json()
             user_data = gql.get("data", {}).get("user")
             if user_data:
-                contribs = user_data["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+                prs = user_data["pullRequests"]["totalCount"]
                 stars = sum(n["stargazerCount"] for n in user_data["repositories"]["nodes"])
     except Exception:
         pass
 
-    return repos, stars, contribs, followers
+    return repos, stars, prs, followers
 
 
 def pick_color(r, g, b, lum):
-    if lum < 22:
+    if lum < 20:
         return None
     if r > b + 28 and r > 95:
-        return "#e0b56c" if lum > 135 else "#e07a5f"  # Champagne Gold / Terracotta
+        return "#e0b56c" if lum > 135 else "#e07a5f"
     if b > r + 18 or g > r + 18:
-        return "#5eead4" if lum > 155 else "#38bdf8"  # Seafoam / Riviera Azure
+        return "#5eead4" if lum > 155 else "#38bdf8"
     if lum > 185:
-        return "#f7f3eb"  # Warm Ivory
+        return "#f7f3eb"
     if lum > 110:
         return "#cbd5e1"
     return "#64748b"
 
 
-def avatar_to_svg_rows(cols=54, rows=28):
+def avatar_to_svg_rows(cols=56, rows=29):
     resp = requests.get(AVATAR_URL, timeout=15)
     img = Image.open(BytesIO(resp.content)).convert("RGB")
-    img = ImageEnhance.Contrast(img).enhance(1.3)
+    img = ImageEnhance.Contrast(img).enhance(1.22)
     img = img.resize((cols, rows), Image.Resampling.LANCZOS)
 
     svg_rows = []
@@ -101,9 +101,7 @@ def avatar_to_svg_rows(cols=54, rows=28):
         if curr_text:
             runs.append((curr_color, curr_text))
 
-        tspans = "".join(
-            f'<tspan fill="{c}">{escape(t)}</tspan>' for c, t in runs
-        )
+        tspans = "".join(f'<tspan fill="{c}">{escape(t)}</tspan>' for c, t in runs)
         svg_rows.append(f'    <text x="24" y="{y_pos}">{tspans}</text>')
 
     return "\n".join(svg_rows)
@@ -134,11 +132,11 @@ def stat_pair(y, k1, v1, k2, v2, col_w=27):
 
 
 def build_svg():
-    repos, stars, contribs, followers = fetch_github_stats()
+    repos, stars, prs, followers = fetch_github_stats()
     ascii_svg = avatar_to_svg_rows()
 
     right_rows = "\n".join([
-        '    <text x="415" y="36"><tspan class="header">rihad@github</tspan> <tspan class="subhead">· Monte Carlo Edition</tspan> <tspan class="rule">───────────────────────</tspan></text>',
+        f'    <text x="415" y="36"><tspan class="header">rihad@github</tspan> <tspan class="rule">{"─" * 45}</tspan></text>',
         kv_line(58,  "OS:", "macOS, Linux"),
         kv_line(74,  "Uptime.GitHub:", "since 2018"),
         kv_line(90,  "Role:", "Principal Software Engineer"),
@@ -160,7 +158,7 @@ def build_svg():
         kv_line(382, "LinkedIn:", "in/rihadvariawa"),
         '    <text x="415" y="408" class="section">GITHUB STATS</text>',
         stat_pair(424, "Repos:", repos, "Stars:", stars),
-        stat_pair(440, "Contribs:", contribs, "Followers:", followers),
+        stat_pair(440, "Pull Reqs:", prs, "Followers:", followers),
     ])
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="465" viewBox="0 0 880 465">
@@ -182,9 +180,8 @@ def build_svg():
       font-size: 12px;
       white-space: pre;
     }}
-    .ascii-row {{ font-size: 11px; }}
+    .ascii-row {{ font-size: 10.8px; }}
     .header {{ fill: #f7f3eb; font-weight: 700; letter-spacing: 0.4px; }}
-    .subhead {{ fill: #e0b56c; font-weight: 600; }}
     .section {{ fill: #e07a5f; font-weight: 700; font-size: 11px; letter-spacing: 1.5px; }}
     .key {{ fill: #e0b56c; font-weight: 500; }}
     .dots {{ fill: #334155; }}
