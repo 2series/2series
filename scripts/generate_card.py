@@ -202,7 +202,7 @@ def build_svg():
         kv_line(303, "Experience:", "12+ yrs (FinTech & AI)"),
         '    <text x="425" y="331" class="section">CONTACT</text>',
         kv_line(348, "Email:", "rihadv021@gmail.com"),
-        kv_line(364, "Portfolio:", "rihadvariawa.carrd.co"),
+        kv_line(364, "Portfolio:", "2series.github.io"),
         kv_line(380, "LinkedIn:", "in/rihadvariawa"),
         '    <text x="425" y="406" class="section">GITHUB STATS (LIVE)</text>',
         stat_pair(422, "Repos:", repos, "Stars:", stars),
