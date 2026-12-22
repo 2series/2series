@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://cal.com/rihad-variawa" target="_blank"><img src="https://img.shields.io/badge/Call-cal.com-0B1320?style=for-the-badge&logo=googlecalendar&logoColor=5EEAD4&labelColor=17253B" alt="Schedule a Call"/></a>
-  <a href="https://img.shields.io/badge/Site-2series.github.io-0B1320?style=for-the-badge&logo=About.me&logoColor=E0B56C&labelColor=17253B" alt="Portfolio"/></a>
+  <a href="https://2series.github.io/" target="_blank"><img href="https://img.shields.io/badge/Site-2series.github.io-0B1320?style=for-the-badge&logo=About.me&logoColor=E0B56C&labelColor=17253B" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/rihadvariawa/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1320?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=17253B" alt="LinkedIn"/></a>
   <a href="https://medium.com/@rihadvariawa" target="_blank"><img src="https://img.shields.io/badge/Blog-Medium-0B1320?style=for-the-badge&logo=medium&logoColor=EFE9DE&labelColor=17253B" alt="Medium"/></a>
   <a href="mailto:rihadv021@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1320?style=for-the-badge&logo=gmail&logoColor=E07A5F&labelColor=17253B" alt="Email"/></a>
